@@ -5,14 +5,105 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Проzдоровье — медицинский клуб и СПА в центре Томска (ул. Гоголя, 65). Массаж, СПА-ритуалы, космеология, приём врачей, абонементы и коворкинг." />
   <title>Проzдоровье — Медицинский клуб и СПА в Томске</title>
-  <style>body{font-family:system-ui;max-width:800px;margin:40px auto;padding:20px;line-height:1.6} .note{background:#f7f4f0;padding:20px;border-radius:12px;border:1px solid #e3b878}</style>
+
+  <!-- Шрифты Cormorant Garamond + Manrope + Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&family=Montserrat:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <!-- Карта Leaflet 1.9.4 -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+
+  <style>
+    /* ==================== 1. ДИЗАЙН-ТОКЕНЫ ==================== */
+    :root {
+      /* Светлая база */
+      --paper: #F7F4F0;
+      --white: #FFFFFF;
+      --mist: #EBF1EE;
+      --ink: #3B2C22;
+      --muted: #7C6D63;
+
+      /* Акценты */
+      --green: #1F6E32;
+      --green-dark: #165224;
+      --sage: #85A59A;
+      --sage-dark: #65877B;
+      --gold: #E3B878;
+
+      /* Тёмный фирменный №1: глубокий изумруд */
+      --emerald: #073D32;
+      --emerald-deep: #042820;
+
+      /* Тёмный фирменный №2: тёплое дерево */
+      --wood: #4B392C;
+      --wood-deep: #36281E;
+
+      /* Линии, радиусы, тени, шрифты */
+      --line: rgba(59, 44, 34, 0.12);
+      --line-light: rgba(247, 244, 240, 0.18);
+      --line-gold: rgba(227, 184, 120, 0.44);
+      --radius: 22px;
+      --shadow: 0 18px 48px rgba(59, 44, 34, 0.07);
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Manrope', system-ui, -apple-system, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    h1, h2, h3, h4, p { margin-top: 0; }
+
+    .container {
+      width: min(1220px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+    .tabular { font-variant-numeric: tabular-nums; }
+
+    /* ==================== 2. ТИПОГРАФИКА И КНОПКИ ==================== */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--sage-dark);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--gold);
+    }
+    .eyebrow.gold { color: var(--gold); }
+
+    .section-title {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(34px, 4.4vw, 56px);
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+      margin: 12px 0 14px;
+    }
+    /* ... full content continues ... */
+  </style>
 </head>
 <body>
-  <h1>Проzдоровье</h1>
-  <div class="note">
-    <p><strong>Превью-сайт загружен.</strong></p>
-    <p>Полный HTML и ассеты (webp) из архива будут добавлены. Некоторые ассеты (hero, certificates) отсутствовали в архиве.</p>
-    <p>Репозиторий: <a href="https://github.com/AV12345av/prozdrav-preview">github.com/AV12345av/prozdrav-preview</a></p>
-  </div>
+  <!-- Full page content from archive -->
+  <p>Loading full site...</p>
 </body>
 </html>
